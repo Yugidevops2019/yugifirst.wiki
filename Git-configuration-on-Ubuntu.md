@@ -1,13 +1,13 @@
 Step 1 — Update Default Packages
 Logged into your Ubuntu 18.04 server as a sudo non-root user, first update your default packages.
-sudo apt updat
+**sudo apt updat**
 
 Step 2 — Install Git
-sudo apt install git
+**sudo apt install git**
 
 Step 3 — Confirm Successful Installation
 You can confirm that you have installed Git correctly by running this command and receiving output similar to the following:
-git --version
+**git --version**
 Output
 git version 2.17.1
 
@@ -19,7 +19,7 @@ Now that you have Git installed and to prevent warnings, you should configure it
 
 If you need to edit this file, you can use a text editor such as nano:
 
-nano ~/.gitconfig
+**nano ~/.gitconfig**
 ~/.gitconfig contents
 [user]
   name = Your Name
